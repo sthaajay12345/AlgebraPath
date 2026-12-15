@@ -12,11 +12,11 @@ from pathlib import Path
 from flask import (Flask, flash, jsonify, redirect, render_template, request, session,
                    url_for)
 
-from algebrapath import llm_hints
-from algebrapath.learner_model import LearnerStore, valid_nickname
-from algebrapath.ontology_service import OntologyService
-from algebrapath.question_bank import parse_answer
-from algebrapath.tutor import Tutor
+import llm_hints
+from learner_model import LearnerStore, valid_nickname
+from ontology_service import OntologyService
+from question_bank import parse_answer
+import Tutor
 
 HERE = Path(__file__).resolve().parent
 
